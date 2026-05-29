@@ -12,7 +12,7 @@
   // Construct WhatsApp text message
   let whatsappUrl = $derived(() => {
     const text = encodeURIComponent(`Hello Habby Herbal's, I am interested in ordering the Ale & Opa-Eyin Bitters (${selected.volume}) for ${selected.price}. Please guide me on payment and delivery.`);
-    return `https://wa.me/2348031234567?text=${text}`;
+    return `https://wa.me/2348027763812?text=${text}`;
   });
 
   // Construct Contact Page URL
@@ -155,4 +155,4 @@
     </div>
 
   </div>
-</div>
+</div>
